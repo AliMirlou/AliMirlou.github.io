@@ -6,7 +6,7 @@ A modern, responsive portfolio and CV website built with Preact and Tailwind CSS
 
 ## About Me
 
-I'm a Full-Stack Web Developer and DevOps Engineer with expertise in microservices architecture, cloud infrastructure, container orchestration, CI/CD pipelines, and developing complex systems. I work with technologies like Next.js, Django, Kubernetes, and emerging AI technologies.
+I'm a Full-Stack Web Developer and DevOps Engineer with expertise in microservices architecture, cloud infrastructure, container orchestration, CI/CD pipelines, and developing complex systems. I work with technologies like Next.js, Vue.js, NestJS, Django, Kubernetes, and emerging AI technologies.
 
 ## 🚀 Current Role
 
@@ -15,7 +15,7 @@ Co-Founder and Software Engineer @ [RoboEpics](https://roboepics.com)
 ## 🛠 Technical Skills
 
 - Frontend: Next.js, React.js, Vue.js
-- Backend: Django, Express.js, FastAPI, Golang
+- Backend: NestJS, Django, Express.js, FastAPI, Golang
 - DevOps: Docker, Kubernetes, GitLab CI/CD
 - Cloud: Azure (AKS, Container Apps)
 - Databases: MongoDB, PostgreSQL
@@ -57,4 +57,4 @@ Co-Founder and Software Engineer @ [RoboEpics](https://roboepics.com)
 This project is open source and available under the [MIT License](LICENSE).
 
 ---
-Last Updated: 25/1/2025
+Last Updated: 2026-12-08
