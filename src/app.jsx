@@ -153,6 +153,7 @@ export function App() {
               <div className="md:pl-1.5 lg:p-0 lg:my-2 col-[span_15] lg:col-span-1 relative after:absolute after:top-0 after:right-0 after:w-[0.5px] after:h-full after:bg-linear-to-b after:from-transparent after:via-emerald-500 after:to-transparent before:absolute before:top-0 before:left-0 before:w-0.5 before:h-full before:bg-linear-to-b before:from-transparent before:via-emerald-500 before:to-transparent lg:after:hidden lg:before:hidden">
                 <h4 className="font-medium mb-2">Backend Development</h4>
                 <div className="flex flex-wrap gap-1 lg:gap-2">
+                  <SkillBadge name="NestJS" darkMode={darkMode} />
                   <SkillBadge name="Django" darkMode={darkMode} />
                   <SkillBadge name="Express.js" formattedName="express" darkMode={darkMode} />
                   <SkillBadge name="FastAPI" darkMode={darkMode} />

@@ -37,7 +37,7 @@ export const positions = [
 
     startDate: "2025-09",
 
-    title: "Back End Developer",
+    title: "Software Engineer",
     employmentType: "Full-time, On-site",
     project: "Shirdal",
     projectUrl: "https://kaman.ir",
@@ -45,6 +45,8 @@ export const positions = [
     summary: "**Shirdal** is a secure enterprise **video management platform for CCTV systems**, supporting **3,000+ camera types**, **70+ brands**, **ONVIF** compatibility, **encrypted storage**, advanced alarms, flexible recording, and integration with access control, **AI analytics**, and centralized monitoring systems.",
     skills: [
       { name: "Node.js", formattedName: "nodedotjs" },
+      { name: "Vue.js" },
+      { name: "NestJS" },
       { name: "AWS" },
       { name: "Kubernetes" }
     ]
